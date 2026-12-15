@@ -36,7 +36,7 @@ These insights supports the stakholders decision-making, provided that solid num
 
 ---
 
-# Licesnce:
+# Licence:
 
 This project is MIT License. You are free to share, modify and use it with proper attribution.
 
