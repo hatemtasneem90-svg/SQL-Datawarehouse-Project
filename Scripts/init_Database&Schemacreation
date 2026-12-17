@@ -1,0 +1,27 @@
+/*
+This is to create a DB and the three different schemas we need to use
+*/
+
+
+
+
+
+
+
+SELECT @@VERSION AS SQLServerVersion;
+
+CREATE DATABASE Datawarehouse_project;
+
+SELECT name
+FROM sys.databases
+WHERE name = 'Datawarehouse_project';
+
+USE Datawarehouse_project;
+
+
+CREATE SCHEMA Bronze_Layer;
+GO
+CREATE SCHEMA Silver_Layer;
+GO
+CREATE SCHEMA Gold_Layer;
+GO
